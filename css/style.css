@@ -1,0 +1,219 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  color: #dbe7ef;
+  background: #0f1720;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ---------- Верхняя полоса ---------- */
+.topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 22px;
+  background: #0d141c;
+  border-bottom: 2px solid #35d07f;
+}
+
+.logo {
+  font-weight: 700;
+  letter-spacing: 2px;
+  font-size: 15px;
+  color: #e6f1f8;
+}
+
+.meta {
+  font-size: 13px;
+  color: #7fe3b0;
+}
+
+/* ---------- Ряд: панель + контент ---------- */
+.layout {
+  display: flex;
+  flex: 1;
+}
+
+/* ---------- Левая панель ---------- */
+.sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  width: 250px;
+  flex-shrink: 0;
+  padding: 18px 12px;
+  background: #152230;
+  border-right: 1px solid #223446;
+}
+
+.sidebar-title {
+  font-size: 11px;
+  letter-spacing: 1.5px;
+  color: #5fb98a;
+  padding: 0 12px 10px;
+}
+
+.nav-link {
+  display: block;
+  padding: 11px 12px;
+  border-radius: 3px;
+  color: #d3e3ee;
+  text-decoration: none;
+  font-weight: 600;
+  font-size: 14px;
+  border-left: 4px solid transparent;
+  transition: background 0.2s;
+}
+
+.nav-link:hover {
+  background: #1c2f40;
+}
+
+.nav-link.active {
+  background: #1e3a2b;
+  border-left-color: #35d07f;
+  color: #ffffff;
+}
+
+/* ---------- Контент ---------- */
+.content {
+  flex: 1;
+  padding: 28px 32px;
+  background: #101a24;
+}
+
+.content h1 {
+  font-size: 26px;
+  margin-bottom: 10px;
+  color: #ffffff;
+}
+
+.lead {
+  color: #b6c8d6;
+  line-height: 1.5;
+  margin-bottom: 22px;
+  font-size: 15px;
+}
+
+/* ---------- Карточки ---------- */
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-bottom: 26px;
+}
+
+.card {
+  flex: 1 1 210px;
+  padding: 16px;
+  background: #14222f;
+  border: 1px solid #24384a;
+  border-top: 3px solid #35d07f;
+  border-radius: 2px;
+}
+
+.card-tag {
+  display: block;
+  font-size: 10px;
+  letter-spacing: 1px;
+  color: #7fe3b0;
+  margin-bottom: 6px;
+}
+
+.card h3 {
+  font-size: 15px;
+  margin-bottom: 8px;
+  color: #ffffff;
+}
+
+.card p {
+  font-size: 13.5px;
+  color: #a9bdcc;
+  line-height: 1.45;
+}
+
+/* ---------- Кнопка ---------- */
+.btn {
+  display: inline-block;
+  padding: 12px 20px;
+  background: #3ddc84;
+  color: #0f1720;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 14px;
+  border-radius: 2px;
+  transition: background 0.2s;
+}
+
+.btn:hover {
+  background: #2fc473;
+}
+
+.btn-light {
+  background: #dff7ea;
+}
+
+.btn-light:hover {
+  background: #c8efdb;
+}
+
+/* ---------- Подвал ---------- */
+.footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 22px;
+  background: #0d141c;
+  border-top: 2px solid #35d07f;
+  color: #8fb8a5;
+  font-size: 13px;
+}
+
+/* ---------- Узкий экран (360px) ---------- */
+@media (max-width: 700px) {
+  .layout {
+    flex-direction: column;
+  }
+
+  .sidebar {
+    width: 100%;
+    flex-direction: row;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 8px;
+    padding: 12px;
+    border-right: none;
+    border-bottom: 1px solid #223446;
+  }
+
+  .sidebar-title {
+    width: 100%;
+    padding: 0 4px 4px;
+    margin: 0;
+  }
+
+  .nav-link {
+    flex: 1 1 auto;
+  }
+
+  .content {
+    padding: 20px 16px;
+  }
+
+  .content h1 {
+    font-size: 22px;
+  }
+
+  .footer {
+    flex-direction: column;
+    gap: 6px;
+    text-align: center;
+  }
+}
